@@ -1,8 +1,17 @@
 # SOMA · インタラクティブ 3D 人体解剖・ヘルスケア図鑑
 
-> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+[English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · **[作品集](https://crazysop.github.io/projects/soma-anatomy-health/?lang=ja)**<br>
+[Deutsch](README.de.md)
 
-[English](README.md) | **日本語** | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md)
+<a href="https://crazysop.github.io/projects/soma-anatomy-health/?lang=ja"><img align="right" src=".github/rootseeker.png" width="80" alt="SOMA"></a>
+
+`ローカル実行` · WebGL · Three.js · Python
+
+**3D モデルの筋肉から関連する運動を調べ、体組成を左右で比較できます。**
+
+Python 3.10 以上で `python start.py --port 8766` を実行し、WebGL 対応ブラウザーで開きます。学習用であり診断用ではありません。
+
+[素材ライセンス](ASSET-LICENSES.md)
 
 **ChatGPT Vibe Coding** · WebGL / Three.js による 3D 人体解剖・筋連動トレーニング・体型比較プラットフォーム
 
@@ -57,3 +66,11 @@ python validate-startup.py
 - **Three.js**：**MIT License**
 
 詳細は [ASSET-LICENSES.md](ASSET-LICENSES.md) をご覧ください。
+
+---
+
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+
+---
+
+[← RootSeeker · すべての作品](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.ja.md)

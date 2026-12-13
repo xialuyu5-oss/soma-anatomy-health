@@ -1,8 +1,17 @@
 # SOMA · 人体解剖与健康
 
-> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+[English](README.md) · **简体中文** · [日本語](README.ja.md) · **[作品集](https://crazysop.github.io/projects/soma-anatomy-health/?lang=zh-CN)**<br>
+[Deutsch](README.de.md)
 
-[English](README.md) | [日本語](README.ja.md) | **简体中文** | [Deutsch](README.de.md)
+<a href="https://crazysop.github.io/projects/soma-anatomy-health/?lang=zh-CN"><img align="right" src=".github/rootseeker.png" width="80" alt="SOMA"></a>
+
+`本机演示` · WebGL · Three.js · Python
+
+**在三维模型上选中肌肉，查看关联动作，并排比较两种身体组成。**
+
+用 Python 3.10+ 运行 `python start.py --port 8766`，在支持 WebGL 的浏览器中查看。仅用于学习，不用于诊断。
+
+[素材许可](ASSET-LICENSES.md)
 
 **ChatGPT Vibe Coding** · 交互式 3D 人体解剖与健康教育网站
 
@@ -89,3 +98,11 @@ python validate-startup.py
 - 应用代码尚未另外授予统一的开源许可证。仓库公开不改变第三方素材的许可条件。
 
 完整作者、固定版本、派生处理及截图许可见 [ASSET-LICENSES.md](ASSET-LICENSES.md)。
+
+---
+
+> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+
+---
+
+[← RootSeeker · 全部作品](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.zh-CN.md)
